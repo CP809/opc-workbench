@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-14 18:55:19",
-  "updateTs": 1797245719,
+  "updateTime": "2026-12-14 19:00:35",
+  "updateTs": 1797246035,
   "date": "2026-12-14",
   "total": 30,
   "ai_news": [
@@ -40,13 +40,6 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "我把项目里的 Axios 封装全删了：重写 200 行原生请求代码，消灭了 80% 的玄学 Bug",
-      "summary": "结合掘金前端区偏爱“架构重构翻车”、“痛点实战”和“反常识解局”的调性，这次咱们聊一个特别容易被忽视，但一炸就会导致全线崩溃的领域：网络请求层（API 层）的设计。 AI 写单个组件的请求逻辑简直神速",
-      "url": "https://juejin.cn/post/7717881371324186687",
-      "ts": 1797044616,
-      "source": "掘金·AI热文"
-    },
-    {
       "title": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
       "summary": "大家好，我是 COCO。 最近在重构自己的网站，想把整个首页设计的更有科技感一点。 我还是非常享受这个过程中，有点回到 25 年之前写 CSS 文章的感觉。当然，这几天重构的过程中，发现一个很有意思的",
       "url": "https://juejin.cn/post/7718670531814506506",
@@ -54,10 +47,17 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "OpenAI 发布 GPT-6.3 As",
-      "summary": "北京时间 12 日凌晨，OpenAI 发布 GPT-6.3 Astra。它在 Terminal-Bench 4.1 上拿到 67.3%，同一张表里 Claude Fable 5.2 是 65.8%；这",
-      "url": "https://juejin.cn/post/7717880494365818943",
-      "ts": 1797033796,
+      "title": "我把项目里的 Axios 封装全删了：重写 200 行原生请求代码，消灭了 80% 的玄学 Bug",
+      "summary": "结合掘金前端区偏爱“架构重构翻车”、“痛点实战”和“反常识解局”的调性，这次咱们聊一个特别容易被忽视，但一炸就会导致全线崩溃的领域：网络请求层（API 层）的设计。 AI 写单个组件的请求逻辑简直神速",
+      "url": "https://juejin.cn/post/7717881371324186687",
+      "ts": 1797044616,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "Anthropic 的工程师如何把想法做成 AI 智能体",
+      "summary": "Anthropic 前线部署工程团队与企业客户协作，用五阶段、十三步的可重复流程，把单个智能体从用例遴选、设计、评测与签批一路推进到受监管行业中的生产环境。",
+      "url": "https://juejin.cn/post/7717897013388525577",
+      "ts": 1797029231,
       "source": "掘金·AI热文"
     },
     {
@@ -140,17 +140,17 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "折腾了好几个富文本编辑器后，我自己基于 Web Component 写了一个",
-      "summary": "它就是浏览器原生支持的自定义标签，不绑定任何运行时。不管项目是 Vue、React、Svelte，还是老 jQuery、纯静态页面，引入一份 JS 直接写标签就能跑，不用写适配器、不用处理框架生命周期",
-      "url": "https://juejin.cn/post/7718271479658135615",
-      "ts": 1797137928,
+      "title": "从 0 到一键上线：Spring Boot + Vue3 + TS + Redis 轻量全栈实战",
+      "summary": "给你一个周末、一台 2C4G 云服务器，怎么把 Spring Boot、Vue3、TypeScript、Redis 和 MySQL 做成真正能访问的项目？这篇文章不只搭架子，还会把认证、缓存、限流、幂",
+      "url": "https://juejin.cn/post/7718005494057091107",
+      "ts": 1797072752,
       "source": "掘金·技术热文"
     },
     {
       "title": "华为站在万亿门前高管为何主动泼冷水",
-      "summary": "热度 27128390",
-      "url": "https://www.toutiao.com/trending/7719080437091405348/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719080437091405348%22%2C%22hot_board_impr_id%22%3A%22202612141855195C97A5A0DB60E8C34835%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E7%AB%99%E5%9C%A8%E4%B8%87%E4%BA%BF%E9%97%A8%E5%89%8D%E9%AB%98%E7%AE%A1%E4%B8%BA%E4%BD%95%E4%B8%BB%E5%8A%A8%E6%B3%BC%E5%86%B7%E6%B0%B4%22%7D&rank=&style_id=40132&topic_id=7719080437091405348",
-      "ts": 1797245719,
+      "summary": "热度 22328172",
+      "url": "https://www.toutiao.com/trending/7719080437091405348/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719080437091405348%22%2C%22hot_board_impr_id%22%3A%22202612141900354953E023D4480B25D1CE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E7%AB%99%E5%9C%A8%E4%B8%87%E4%BA%BF%E9%97%A8%E5%89%8D%E9%AB%98%E7%AE%A1%E4%B8%BA%E4%BD%95%E4%B8%BB%E5%8A%A8%E6%B3%BC%E5%86%B7%E6%B0%B4%22%7D&rank=&style_id=40132&topic_id=7719080437091405348",
+      "ts": 1797246035,
       "source": "今日热榜"
     },
     {
