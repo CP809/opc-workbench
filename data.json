@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-21 10:26:53",
-  "updateTs": 1797820013,
+  "updateTime": "2026-12-21 10:42:35",
+  "updateTs": 1797820955,
   "date": "2026-12-21",
   "total": 30,
   "ai_news": [
@@ -54,10 +54,10 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样",
-      "summary": "AI 写代码的时代，架构反而更重要了。开源 kdev 让 Android、iOS、Flutter、React Native 用同一套分层和类名，并通过 MCP 让 AI Agent 直接上手。",
-      "url": "https://juejin.cn/post/7720206324656357410",
-      "ts": 1797576964,
+      "title": "从 17 到 88 tok/s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录",
+      "summary": "同一台 8GB 显卡，同一个 Qwen4-35B 模型：Strata 仅 17 tok/s，换 Basalt 跑到 58–88 tok/s，加载 17.5 秒、上下文 256K。附三个坑与复现清单。",
+      "url": "https://juejin.cn/post/7720103820781436970",
+      "ts": 1797515511,
       "source": "掘金·AI热文"
     },
     {
@@ -119,10 +119,10 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "从 17 到 88 tok/s：8GB 显卡跑 Qwen4-35B 的 Basalt 部署实录",
-      "summary": "同一台 8GB 显卡，同一个 Qwen4-35B 模型：Strata 仅 17 tok/s，换 Basalt 跑到 58–88 tok/s，加载 17.5 秒、上下文 256K。附三个坑与复现清单。",
-      "url": "https://juejin.cn/post/7720103820781436970",
-      "ts": 1797515511,
+      "title": "AI 写代码越来越快，我反而更需要统一的架构：开源 kdev，让四端代码长成一个样",
+      "summary": "AI 写代码的时代，架构反而更重要了。开源 kdev 让 Android、iOS、Flutter、React Native 用同一套分层和类名，并通过 MCP 让 AI Agent 直接上手。",
+      "url": "https://juejin.cn/post/7720206324656357410",
+      "ts": 1797576964,
       "source": "掘金·技术热文"
     },
     {
@@ -140,17 +140,10 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "用天气接口做一个实时天气页面（JS 实战，附完整代码）",
-      "summary": "一、结论 天气页面不难，但接口的行为和你想的不一样： extensions=all 并不是“base + 预报”，它只返回预报，不返回实时天气 接口有频率限制，连续请求会返回 API rate lim",
-      "url": "https://juejin.cn/post/7720151342279442474",
-      "ts": 1797564678,
-      "source": "掘金·技术热文"
-    },
-    {
       "title": "特朗普说芯片产自中国台湾意味什么",
-      "summary": "热度 3013872",
-      "url": "https://www.toutiao.com/trending/7721548427598761510/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721548427598761510%22%2C%22hot_board_impr_id%22%3A%22202612211026526CD806881E63ED5250F6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%8A%AF%E7%89%87%E4%BA%A7%E8%87%AA%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E6%84%8F%E5%91%B3%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7721548427598761510",
-      "ts": 1797820013,
+      "summary": "热度 4558185",
+      "url": "https://www.toutiao.com/trending/7721548427598761510/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721548427598761510%22%2C%22hot_board_impr_id%22%3A%22202612211042352F65A6BC2ADE60BA7C4F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%8A%AF%E7%89%87%E4%BA%A7%E8%87%AA%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E6%84%8F%E5%91%B3%E4%BB%80%E4%B9%88%22%7D&rank=&style_id=40132&topic_id=7721548427598761510",
+      "ts": 1797820955,
       "source": "今日热榜"
     },
     {
@@ -165,6 +158,13 @@
       "summary": "ChatGPT 变笨了吗？社区里 6 种降智检测法，糖果题答案 21，有一半的「变笨」其实是额度用完的回落。",
       "url": "https://juejin.cn/post/7720539858326650890",
       "ts": 1797645321,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "别再直接导 CSV 了：运营打开全是乱码，我踩了6个坑",
+      "summary": "后台导出 CSV 的 6 个坑真跑实测：UTF-8 BOM 乱码、RFC 4180 转义、长数字精度、公式注入、20 万行导出耗时峰值、Blob 下载细节，附零依赖安全导出函数。",
+      "url": "https://juejin.cn/post/7720212588693372979",
+      "ts": 1797576039,
       "source": "掘金·技术热文"
     },
     {
