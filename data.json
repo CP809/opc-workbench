@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-22 12:03:02",
-  "updateTs": 1797912182,
+  "updateTime": "2026-12-22 12:18:17",
+  "updateTs": 1797913097,
   "date": "2026-12-22",
   "total": 30,
   "ai_news": [
@@ -47,17 +47,17 @@
       "source": "掘金·AI热文"
     },
     {
-      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
-      "summary": "前几篇咱们聊了 Prefill 与 Decode 的分工、KV Cache 的空间换时间，还有 TTFT、ITL 这些度量衡。但说到底，软件写得再花哨，最后全得落在物理芯片上跑...",
-      "url": "https://juejin.cn/post/7721301601008992266",
-      "ts": 1797829783,
-      "source": "掘金·AI热文"
-    },
-    {
       "title": "Codex、Claude Code、DSH 省 Token 神器火了！暴涨至 4.3 万 Star。",
       "summary": "你好，我是小 G。我发现身边不少朋友在使用 AI 编程的时候，除了关心模型写代码的能力，还挺关心使用成本的。 尤其是关注我的不少学生朋友，每个月拿出几百块钱订阅 AI 编程工具，确实是一笔不小的开销，",
       "url": "https://juejin.cn/post/7721546107588050963",
       "ts": 1797845096,
+      "source": "掘金·AI热文"
+    },
+    {
+      "title": "浅析大模型推理十二篇之 AI Accelerator：模型为什么能跑得快，也为什么会卡住？",
+      "summary": "前几篇咱们聊了 Prefill 与 Decode 的分工、KV Cache 的空间换时间，还有 TTFT、ITL 这些度量衡。但说到底，软件写得再花哨，最后全得落在物理芯片上跑...",
+      "url": "https://juejin.cn/post/7721301601008992266",
+      "ts": 1797829783,
       "source": "掘金·AI热文"
     },
     {
@@ -154,10 +154,10 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "黄仁勋年终信：英伟达将走向太空计算",
-      "summary": "热度 398339",
-      "url": "https://www.toutiao.com/trending/7721895758718307867/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721895758718307867%22%2C%22hot_board_impr_id%22%3A%2220261222120302C57F1757CB95917A6289%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B9%B4%E7%BB%88%E4%BF%A1%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%B0%86%E8%B5%B0%E5%90%91%E5%A4%AA%E7%A9%BA%E8%AE%A1%E7%AE%97%22%7D&rank=&style_id=40132&topic_id=7721895758718307867",
-      "ts": 1797912182,
+      "title": "特朗普涉台芯片言论引发不同解读",
+      "summary": "热度 603753",
+      "url": "https://www.toutiao.com/trending/7721500153731465737/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721500153731465737%22%2C%22hot_board_impr_id%22%3A%2220261222121817186AB0585E55B63E992C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%B6%89%E5%8F%B0%E8%8A%AF%E7%89%87%E8%A8%80%E8%AE%BA%E5%BC%95%E5%8F%91%E4%B8%8D%E5%90%8C%E8%A7%A3%E8%AF%BB%22%7D&rank=&style_id=40132&topic_id=7721500153731465737",
+      "ts": 1797913097,
       "source": "今日热榜"
     },
     {
