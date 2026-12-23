@@ -1,6 +1,6 @@
 {
-  "updateTime": "2026-12-23 11:29:17",
-  "updateTs": 1797996557,
+  "updateTime": "2026-12-23 11:40:31",
+  "updateTs": 1797997231,
   "date": "2026-12-23",
   "total": 30,
   "ai_news": [
@@ -154,17 +154,17 @@
       "source": "掘金·技术热文"
     },
     {
-      "title": "🔥🔥Orca 已经把“AI 代理”做成了开源控制台",
-      "summary": "如果你现在还在一个终端窗口里，老老实实等 Claude Code 或 Codex 跑完一个任务，再手动切分支、开下一个——这件事本身已经变成效率瓶颈了。 2026 年的 coding agent 单兵",
-      "url": "https://juejin.cn/post/7721562177899954185",
-      "ts": 1797839401,
-      "source": "掘金·技术热文"
-    },
-    {
       "title": "Android CLI 又更新了！40+ skills、77% 提速、自操作UI",
       "summary": "前言 近日，Google 的 agent-first 命令行工具Android CLI 又进行了大更新： Agent 看UI：语义化操作 UI 官方 Agent 插件：Antigravity / Cl",
       "url": "https://juejin.cn/post/7721150596523425802",
       "ts": 1797818725,
+      "source": "掘金·技术热文"
+    },
+    {
+      "title": "🔥🔥Orca 已经把“AI 代理”做成了开源控制台",
+      "summary": "如果你现在还在一个终端窗口里，老老实实等 Claude Code 或 Codex 跑完一个任务，再手动切分支、开下一个——这件事本身已经变成效率瓶颈了。 2026 年的 coding agent 单兵",
+      "url": "https://juejin.cn/post/7721562177899954185",
+      "ts": 1797839401,
       "source": "掘金·技术热文"
     },
     {
